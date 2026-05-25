@@ -64,6 +64,5 @@ pip install pandas numpy scikit-learn matplotlib shap statsmodelsgit
 **3. Run the pipeline**
 
 ```bash
-git clone [https://github.com/serene789/IFTE0004_Volatility-Forecasting-ML]
-cd Volatility-Forecasting-ML
+python model_trainer.py
 ```
